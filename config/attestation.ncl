@@ -6,7 +6,6 @@
 # before receiving signed artifacts.
 #
 # Copyright (c) 2026 Jonathan D.A. Jewell (hyperpolymath)
-
 {
   attestation = {
     # Enable node attestation for deployments

@@ -5,7 +5,6 @@
 # Used by the control plane to gradually roll out policy changes.
 #
 # Copyright (c) 2026 Jonathan D.A. Jewell (hyperpolymath)
-
 {
   canary = {
     # Enable canary deployments

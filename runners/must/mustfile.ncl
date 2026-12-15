@@ -21,6 +21,6 @@
     }
   },
   artifacts = {
-    "must:latest": { hash_alg = "shake256", hash = "..." }
+    "must:latest" : { hash_alg = "shake256", hash = "..." }
   }
 }
