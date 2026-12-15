@@ -11,7 +11,6 @@
 # Validated via: nickel check policy/policy.ncl
 #
 # Copyright (c) 2026 Jonathan D.A. Jewell (hyperpolymath)
-
 {
   # Policy metadata
   policy = {
